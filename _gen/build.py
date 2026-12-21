@@ -76,7 +76,7 @@ T='삼성생명 대전 GFC 채용'
 def pcards(items):
     return '<div class="grid">'+''.join(f'<a class="pcard" href="{h}"><div class="pimg" style="background-image:url(assets/img/{img})"></div><div class="pbody"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></div></a>' for h,img,t,d in items)+'</div>'
 # ---------------- index
-page('index.html','삼성생명 GFC 채용','기업재무컨설턴트 | 삼성생명 대전삼성법인지점 GFC사업부와 함께 할 인재를 찾습니다.','''
+page('index.html','삼성생명 대전GFC | 홍병원 팀장','기업재무컨설턴트 | 삼성생명 대전삼성법인지점 GFC사업부와 함께 할 인재를 찾습니다.','''
 <section class="hero-bg"><div class="wrap">
 <div class="hero-txt">
 <span class="eyebrow">YOUR EXPERIENCE, YOUR NEXT CAREER</span>
