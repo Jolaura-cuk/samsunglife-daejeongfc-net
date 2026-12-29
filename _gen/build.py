@@ -349,7 +349,7 @@ page('education.html',f"교육일정 | {T}",'삼성생명 GFC 입문과정 교�
 
 # ---------------- briefing
 page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 일정 안내 및 참가 신청.','''
-<section class="phero has-img" style="background-image:url(assets/img/hotel.jpg)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
+<section class="phero has-img" style="background-image:url(assets/img/hotel_screen.jpg)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
 <p>삼성생명 GFC의 비전과 성공 스토리를 직접 확인하세요. 현직 전문가들의 생생한 경험담과 구체적인 직무 정보를 공유합니다.</p></div></section>
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
 <div style="position:relative"><img src="assets/img/soon.jpg" width="1136" height="1728" alt="COMING SOON 1월 직무설명회, 일정과 장소를 곧 공지할 예정입니다" style="display:block;width:100%;height:auto;border-radius:20px">
