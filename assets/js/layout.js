@@ -61,7 +61,7 @@
       var data = {}, kind = f.getAttribute('data-form');
       if (!f.querySelector('#apply-type')) data['신청 구분'] = kind;
       f.querySelectorAll('input[name], select[name], textarea[name]').forEach(function (el) {
-        if (el.type === 'checkbox' || el.type === 'hidden') return;
+        if (el.type === 'checkbox' || el.type === 'hidden' || (el.type === 'radio' && !el.checked)) return;
         var lb = el.closest('label'), key = el.name;
         if (lb && lb.firstChild && lb.firstChild.nodeType === 3) key = lb.firstChild.textContent.replace(/\(선택\)/g, '').trim() || key;
         var val = el.tagName === 'SELECT' ? (el.selectedOptions[0] ? el.selectedOptions[0].text : '') : el.value;

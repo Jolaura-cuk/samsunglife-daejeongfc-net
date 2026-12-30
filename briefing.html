@@ -20,21 +20,27 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=1798510987">
-<script src="assets/js/config.js?v=1798510987"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=1798642832">
+<script src="assets/js/config.js?v=1798642832"></script>
 </head>
 <body>
 <header id="site-header"></header>
 <main>
 
-<section class="phero has-img" style="background-image:url(assets/img/hotel_screen.jpg?v=1798510987)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
+<section class="phero has-img" style="background-image:url(assets/img/hotel_screen.jpg?v=1798642832)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
 <p>삼성생명 GFC의 비전과 성공 스토리를 직접 확인하세요. 현직 전문가들의 생생한 경험담과 구체적인 직무 정보를 공유합니다.</p></div></section>
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
-<div style="position:relative"><img src="assets/img/soon.jpg?v=1798510987" width="1136" height="1728" alt="COMING SOON 1월 직무설명회, 일정과 장소를 곧 공지할 예정입니다" style="display:block;width:100%;height:auto;border-radius:20px">
-<p style="position:absolute;left:7.75%;bottom:5.8%;margin:0;font-size:clamp(15px,1.6vw,20px);font-weight:600;line-height:1.3;letter-spacing:.02em;color:#99F6E4">문의 Tel. <a data-s="briefing-phone-link" style="color:inherit;text-decoration:none"></a></p></div>
-<form class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-black.png?v=1798510987" alt="Samsung Financial Networks"></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">1월 일정이 정해지면 먼저 안내해 드립니다</p>
+<div class="evs">
+<article class="ev"><div class="ev-top"><div class="ev-date"><small>1월</small><b>12</b><small>화요일</small></div><div class="ev-hd"><h3>삼성생명 GFC 직무설명회</h3><p>삼성생명 둔산사옥 25층</p></div></div>
+<dl class="ev-dl"><div><dt>일시</dt><dd>2027. 1. 12.(화) 11:00~13:00</dd></div><div><dt>장소</dt><dd>삼성생명 둔산사옥 25층</dd></div><div><dt>강의</dt><dd>이종문 조직담당</dd></div><div><dt>문의</dt><dd><a data-s="briefing-phone-link"></a></dd></div></dl>
+<a class="ev-go" href="#apply-briefing" onclick="document.getElementById('ev1').checked=true">1월 12일 설명회 신청하기</a></article>
+<article class="ev"><div class="ev-top"><div class="ev-date"><small>1월</small><b>26</b><small>화요일</small></div><div class="ev-hd"><h3>삼성생명 GFC 직무설명회</h3><p>롯데호텔 씨까페</p></div></div>
+<dl class="ev-dl"><div><dt>일시</dt><dd>2027. 1. 26.(화) 11:00~13:00</dd></div><div><dt>장소</dt><dd>롯데호텔 씨까페</dd></div><div><dt>강의</dt><dd>조민근 지점장</dd></div><div><dt>식사</dt><dd>식사가 제공됩니다</dd></div><div><dt>문의</dt><dd><a data-s="briefing-phone-link"></a></dd></div></dl>
+<a class="ev-go" href="#apply-briefing" onclick="document.getElementById('ev2').checked=true">1월 26일 설명회 신청하기</a></article>
+</div>
+<form id="apply-briefing" class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-black.png?v=1798642832" alt="Samsung Financial Networks"></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">참석하실 일정을 선택해 주세요</p>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
-<label>희망 참석 시기<select name="희망시기"><option>1월 직무설명회 안내 희망</option></select></label><div class="row"><label>참석 인원<select name="참석인원"><option>1명</option><option>2명</option><option>3명 이상</option></select></label><label>현재 직업 (선택)<input name="현재직업" placeholder="예: 금융권, 영업직"></label></div><label>문의 사항 (선택)<textarea name="문의사항" rows="4" placeholder="궁금한 점을 적어 주세요."></textarea></label>
+<fieldset class="evpick"><legend>참석 일정 선택</legend><label class="evopt"><input type="radio" name="참석 일정" id="ev1" value="1월 12일(화) 11:00 삼성생명 둔산사옥 25층" required><span><b>1월 12일(화) 11:00</b><small>삼성생명 둔산사옥 25층</small></span></label><label class="evopt"><input type="radio" name="참석 일정" id="ev2" value="1월 26일(화) 11:00 롯데호텔 씨까페" required><span><b>1월 26일(화) 11:00</b><small>롯데호텔 씨까페</small></span></label><label class="evopt"><input type="radio" name="참석 일정" id="ev3" value="다음 일정 안내 희망" required><span><b>다음 일정 안내 희망</b><small>새 일정이 나오면 알려 드립니다</small></span></label></fieldset><div class="row"><label>참석 인원<select name="참석인원"><option>1명</option><option>2명</option><option>3명 이상</option></select></label><label>현재 직업 (선택)<input name="현재직업" placeholder="예: 금융권, 영업직"></label></div><label>문의 사항 (선택)<textarea name="문의사항" rows="4" placeholder="궁금한 점을 적어 주세요."></textarea></label>
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처 / 설명회 안내 목적 / 안내 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">설명회 참가 신청</button><div class="form-msg"></div>
 </form></div></div></section>
@@ -42,6 +48,6 @@
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=1798510987"></script>
+<script src="assets/js/layout.js?v=1798642832"></script>
 </body>
 </html>
