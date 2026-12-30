@@ -357,7 +357,7 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <dl class="ev-dl"><div><dt>일시</dt><dd>2027. 1. 12.(화) 11:00~13:00</dd></div><div><dt>장소</dt><dd>삼성생명 둔산사옥 25층</dd></div><div><dt>강의</dt><dd>이종문 조직담당</dd></div><div><dt>문의</dt><dd><a data-s="briefing-phone-link"></a></dd></div></dl>
 <a class="ev-go" href="#apply-briefing" onclick="document.getElementById('ev1').checked=true">1월 12일 설명회 신청하기</a></article>
 <article class="ev"><div class="ev-top"><div class="ev-date"><small>1월</small><b>26</b><small>화요일</small></div><div class="ev-hd"><h3>삼성생명 GFC 직무설명회</h3><p>롯데호텔 씨까페</p></div></div>
-<dl class="ev-dl"><div><dt>일시</dt><dd>2027. 1. 26.(화) 11:00~13:00</dd></div><div><dt>장소</dt><dd>롯데호텔 씨까페</dd></div><div><dt>강의</dt><dd>조민근 지점장</dd></div><div><dt>식사</dt><dd>식사가 제공됩니다</dd></div><div><dt>문의</dt><dd><a data-s="briefing-phone-link"></a></dd></div></dl>
+<dl class="ev-dl"><div><dt>일시</dt><dd>2027. 1. 26.(화) 11:00~13:00</dd></div><div><dt>장소</dt><dd>롯데호텔 씨까페</dd></div><div><dt>강의</dt><dd>조민근 지점장</dd></div><div><dt>문의</dt><dd><a data-s="briefing-phone-link"></a></dd></div></dl>
 <a class="ev-go" href="#apply-briefing" onclick="document.getElementById('ev2').checked=true">1월 26일 설명회 신청하기</a></article>
 </div>
 <form id="apply-briefing" class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-black.png" alt="Samsung Financial Networks"></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">참석하실 일정을 선택해 주세요</p>
